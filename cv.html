@@ -34,7 +34,7 @@
   .job h3 { font-size: 17px; font-weight: 600; }
   .job .when { font: 12px var(--mono); color: var(--amber); }
   .job .org { color: var(--cyan); font-size: 14px; }
-  .job .org i { color: var(--dim); font-style: normal; }
+  .job .org i { color: var(--dim); font-style: normal; display: block; font-size: 13px; }
   .job h4 { font: 600 12px var(--mono); color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin: 12px 0 0; }
   @media (max-width: 700px) {
     .cv { padding: 28px 20px; margin-top: 80px; }
@@ -56,6 +56,8 @@
     .cv a { color: #1f6a96; }
     .job { break-inside: avoid; }
     .reveal { opacity: 1 !important; transform: none !important; }
+    .cv h1 { text-transform: none; letter-spacing: 0; }
+    .cv h2, .job h4 { letter-spacing: 0; }
   }
 </style>
 </head>
@@ -89,22 +91,24 @@
   <h2>Professional summary</h2>
   <p>Engineering leader with 20+ years in software and 13+ years leading teams. I combine people leadership, hands-on architecture and delivery management. At MySale Group (OzSale) I led a ten-year modernisation from a monolith to cloud-native microservices. I owned the roadmap, architecture governance and delivery, and grew engineering from 4 to 128 engineers.</p>
   <p>I work equally well as an <b>Engineering Manager</b> building teams and culture, a <b>Technical Lead</b> setting standards and reviewing code, a <b>Solution Architect</b> designing secure, event-driven platforms on AWS and Azure, and a <b>Technical Project Manager</b> running roadmaps, risks and Agile delivery. Deep hands-on expertise in .NET, Kafka, Kubernetes and DevOps. Trusted adviser to the CEO, CPO and CISO.</p>
+  <p><b>AI-native engineering.</b> I use AI coding agents daily, build LLM agents and integrate AI services into business platforms, and teach teams to ship with AI safely, with reviews, tests and architecture still in charge.</p>
 
   <h2>Career highlights</h2>
   <div class="grid">
     <div class="hl"><b>75% faster releases</b><span>monthly to several per week; 3x traffic growth</span></div>
-    <div class="hl"><b>99.9% uptime</b><span>at peak trading; MTTD −65%, MTTR −50%</span></div>
+    <div class="hl"><b>99.9% uptime</b><span>at peak trading; MTTD -65%, MTTR -50%</span></div>
     <div class="hl"><b>35% lower cloud cost</b><span>right-sizing, containers, autoscaling</span></div>
     <div class="hl"><b>4x deployment frequency</b><span>and 60% lower change failure rate</span></div>
     <div class="hl"><b>22% mobile conversion uplift</b><span>40% faster pages after React replatform</span></div>
-    <div class="hl"><b>Test coverage 45% → 80%</b><span>regression cycle time halved at Kindred</span></div>
+    <div class="hl"><b>Test coverage 45% to 80%</b><span>regression cycle time halved at Kindred</span></div>
   </div>
 
   <h2>Core competencies</h2>
   <table>
-    <tr><td>Engineering management</td><td>Engineering strategy and roadmaps, organisational transformation, hiring and scaling teams (4 to 128 engineers), mentoring, distributed and offshore teams, performance and career growth, incident response, 24/7 operational readiness</td></tr>
-    <tr><td>Technical leadership</td><td>Coding standards, code review culture, design forums, shared libraries, branching and release strategy, test automation, hands-on .NET development, AI-assisted engineering (GitHub Copilot, Microsoft Copilot)</td></tr>
-    <tr><td>Solution architecture</td><td>Microservices, event-driven architecture (Kafka), REST APIs, domain-driven design, CQRS, secure service design (OAuth 2.0, RBAC), legacy migration, data lake and ETL/ELT pipelines, performance tuning</td></tr>
+    <tr><td>Engineering management</td><td>Engineering strategy and roadmaps, organisational transformation, people management, hiring and scaling teams (4 to 128 engineers), mentoring, distributed and offshore teams, performance and career growth, incident response, 24/7 operational readiness</td></tr>
+    <tr><td>Technical leadership</td><td>Coding standards, code review culture, design forums, shared libraries, branching and release strategy, unit testing and test automation, technical debt reduction, hands-on .NET development, AI-assisted engineering (GitHub Copilot, Microsoft Copilot)</td></tr>
+    <tr><td>Solution architecture</td><td>Microservices, distributed systems, event-driven architecture (Kafka), REST APIs, domain-driven design, CQRS, secure service design (OAuth 2.0, RBAC), legacy migration, data lake and ETL/ELT pipelines, performance tuning</td></tr>
+    <tr><td>AI engineering</td><td>AI-assisted development with coding agents (Claude Code, GitHub Copilot, Microsoft Copilot), prompt and context engineering, LLM agent design (tool calling, Model Context Protocol, multi-step workflows), AI service integration (Claude, OpenAI / Azure OpenAI APIs), RAG and semantic search, ML.NET, guardrails and AI governance</td></tr>
     <tr><td>Technical project management</td><td>Agile/Scrum (certified), Waterfall, quarterly roadmaps, risk management, stakeholder and executive reporting, delivery metrics (velocity, deployment frequency, change failure rate), vendor and third-party integration, R&amp;D and technology evaluation</td></tr>
     <tr><td>Languages and frameworks</td><td>C#, .NET 11 / .NET Core / .NET Framework, ASP.NET Core, EF Core, WCF, React, TypeScript, JavaScript, ML.NET, Rust</td></tr>
     <tr><td>Cloud and DevOps</td><td>AWS, Azure, Docker, Kubernetes, Terraform, CloudFormation, CI/CD (TeamCity, Octopus, GitHub, Azure DevOps, AWS CodePipeline)</td></tr>
@@ -116,15 +120,15 @@
 
   <div class="job">
     <div class="head"><h3>Engineering Manager / Team Lead</h3><span class="when">May 2023 – Present</span></div>
-    <div class="org">Kindred Group (Unibet) <i>· Sydney · Online gaming and sports betting</i></div>
-    <p>Joined as Senior Developer and was promoted to Engineering Manager. I lead a distributed team of 5 engineers across time zones on high-scale, event-driven services.</p>
+    <div class="org">Kindred Group (Unibet) <i>Sydney NSW, Australia · Online gaming and sports betting</i></div>
+    <p>Joined as Senior Developer and was promoted to Engineering Manager. I manage a distributed team of 5 direct reports across time zones, building scalable, event-driven services.</p>
     <ul>
       <li>Defined and led the migration of the legacy platform to modern .NET, upgrading through each release up to .NET 11, aligned with product and platform roadmaps</li>
       <li>Designed the new platform architecture on Kafka, PostgreSQL and Kubernetes, processing millions of transactions a day</li>
       <li>Integrated high-performance third-party game statistics providers</li>
       <li><b>Raised automated test coverage from 45% to 80%</b> and cut regression cycle time by 50%</li>
       <li>Built Elastic and Grafana dashboards that improved production monitoring and troubleshooting</li>
-      <li>Introduced GitHub Copilot and Microsoft Copilot to the team, with guidelines for safe AI-assisted development</li>
+      <li>Introduced AI-assisted development to the team (GitHub Copilot, Microsoft Copilot, AI coding agents), with guidelines for safe use: human review of all AI output, test-first changes and no secrets or customer data in prompts</li>
       <li>Worked with data science teams to consume machine-learning models through ML.NET</li>
       <li>Own quarterly roadmaps and stakeholder communication; advise product and platform leadership on modernisation priorities and risk</li>
       <li>Run tech seminars on new stack innovations and develop shared internal libraries</li>
@@ -133,7 +137,7 @@
 
   <div class="job">
     <div class="head"><h3>Team Lead</h3><span class="when">Dec 2022 – Apr 2023</span></div>
-    <div class="org">eQ8 <i>· Strategic workforce planning SaaS</i></div>
+    <div class="org">eQ8 <i>Strategic workforce planning SaaS</i></div>
     <ul>
       <li><b>Established the v2.0 platform architecture</b>, engineering standards and delivery model from scratch; first release in 12 weeks</li>
       <li>Led a full-stack team of 4–5 developers using Scrum; <b>sprint velocity up 30%</b> within two quarters</li>
@@ -143,13 +147,13 @@
 
   <div class="job">
     <div class="head"><h3>Senior Security Developer</h3><span class="when">Sep 2022 – Dec 2022</span></div>
-    <div class="org">Simpology <i>· Mortgage technology</i></div>
+    <div class="org">Simpology <i>Mortgage technology</i></div>
     <ul><li>Led the secure back-end integration with Commonwealth Bank home loan APIs on AWS, using .NET Core, Terraform and MySQL</li></ul>
   </div>
 
   <div class="job">
     <div class="head"><h3>Engineering Manager, Head of Platform Engineering and Enterprise Architect</h3><span class="when">Jun 2012 – Aug 2022</span></div>
-    <div class="org">MySale Group PLC (OzSale) <i>· Sydney · Online retail marketplace with 12 e-shops across Australia, New Zealand and South-East Asia · 500K+ monthly active users · $50M annual GMV</i></div>
+    <div class="org">MySale Group PLC (OzSale) <i>Sydney NSW, Australia · Online retail marketplace with 12 e-shops across Australia, New Zealand and South-East Asia · 500K+ monthly active users · $50M annual GMV</i></div>
     <p>End-to-end accountability for platform engineering: roadmap, architecture governance, engineering standards and delivery across all back-end services and customer applications.</p>
     <h4>Engineering management</h4>
     <ul>
@@ -191,26 +195,49 @@
   </div>
 
   <div class="job">
-    <div class="head"><h3>Earlier career</h3><span class="when">1997 – 2009</span></div>
-    <div class="org">Saint Petersburg, Russia</div>
-    <ul>
-      <li><b>Exigen Services</b> — Senior Developer (2008–2009): offshore e-commerce development for a US retailer under certified Scrum 2.0</li>
-      <li><b>Bridge-Quest Labs</b> — Senior Developer (2006–2008): performance-critical SDKs and WPF systems for US government clients</li>
-      <li><b>TELROS</b> — Senior Developer and Lead UI Developer (2003–2006): .NET PBX configuration software for a telecom provider</li>
-      <li><b>Arcadia</b> — Chief QA Engineer (2000–2002); earlier roles as software developer, network administrator and university lecturer in computer systems</li>
-    </ul>
+    <div class="head"><h3>Senior Developer</h3><span class="when">2008 – 2009</span></div>
+    <div class="org">Exigen Services <i>Saint Petersburg, Russia</i></div>
+    <ul><li>Offshore e-commerce development for a US retailer under certified Scrum 2.0</li></ul>
   </div>
+
+  <div class="job">
+    <div class="head"><h3>Senior Developer</h3><span class="when">2006 – 2008</span></div>
+    <div class="org">Bridge-Quest Labs <i>Saint Petersburg, Russia</i></div>
+    <ul><li>Performance-critical SDKs and WPF systems for US government clients</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="head"><h3>Senior Developer and Lead UI Developer</h3><span class="when">2003 – 2006</span></div>
+    <div class="org">TELROS <i>Saint Petersburg, Russia</i></div>
+    <ul><li>.NET PBX configuration software for a telecom provider</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="head"><h3>Chief QA Engineer</h3><span class="when">2000 – 2002</span></div>
+    <div class="org">Arcadia <i>Saint Petersburg, Russia</i></div>
+    <ul><li>Earlier roles (1997–2000): software developer, network administrator and university lecturer in computer systems</li></ul>
+  </div>
+
+  <h2>AI engineering and agents</h2>
+  <ul>
+    <li><b>AI-assisted engineering</b> — Use AI coding agents daily for architecture spikes, code generation, refactoring, test writing, code review and documentation, while engineers keep ownership of design decisions and quality gates</li>
+    <li><b>Agent development</b> — Design and build LLM agents that call tools and APIs, run multi-step workflows and connect to company systems through Model Context Protocol (MCP) servers, with logging, evaluation and human approval for risky actions</li>
+    <li><b>AI integration services</b> — Add AI as a layer between users and business platforms: support automation (self-service answers, ticket triage, agent assist), semantic search over company documents (RAG) and data analysis</li>
+    <li><b>AI-driven modernisation</b> — Step-by-step legacy migration with AI agents doing the heavy lifting on code analysis and conversion, without stopping the business</li>
+    <li><b>Team enablement</b> — Hands-on training in AI tooling and agent workflows, plus guardrails for security, privacy and code quality</li>
+  </ul>
 
   <h2>Open-source projects</h2>
   <p>I build and maintain free desktop tools in Rust in my own time, from architecture and UI through to releases and project websites.</p>
   <ul>
     <li><b><a href="https://h0userus.github.io/joystick-gobloon/">Joystick Gobloon</a></b> — Free joystick mapper for Windows and Linux. It combines device hiding, virtual joysticks (vJoy, uinput) and input mapping in one app, and imports Joystick Gremlin profiles.</li>
     <li><b><a href="https://h0userus.github.io/keyboard-gobloon/">Keyboard Gobloon</a></b> — Lightweight replacement for the Windows language switcher. It fixes text typed in the wrong layout and typos, and optimises AI prompts locally.</li>
+    <li><b><a href="https://h0userus.github.io/monitor-gobloon/">Monitor Gobloon</a></b> — Windows tray app that sleeps one monitor and keeps the others on. Per-screen brightness, contrast, volume, input and HDR over DDC/CI, OLED burn-in protection and signal checks.</li>
   </ul>
 
   <h2>Education, certifications and languages</h2>
   <ul>
-    <li><b>Master's Degree, Computational Complexes, Systems and Networks</b> (Engineer of System Technologies), Saint Petersburg State University of Aerospace Instrumentation, 1993–1999</li>
+    <li><b>Master's Degree, Computational Complexes, Systems and Networks</b> (Engineer of System Technologies), Saint Petersburg State University of Aerospace Instrumentation</li>
     <li><b>Certified Scrum 2.0 practitioner</b></li>
     <li>European Marketing, Management and IT programme, BHI Human Resources Development GmbH, Germany, 2002</li>
     <li><b>Languages:</b> English (professional), Russian (native)</li>
